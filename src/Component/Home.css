@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#row1 p{
+    text-align: center;
+}
+#row1{
+    margin-top: 10px;
+}
+
+#row1 div{
+    background-color: #fff;
+}
+
+
+#row1 p{
+    text-align: center;
+}
+#row1{
+    margin-top: 10px;
+}
+
+#row1 div{
+    background-color: #fff;
+}
+
+
+#row2 p{
+    text-align: center;
+}
+#row2{
+    margin-top: 10px;
+    display: none;
+}
+
+#row2 div{
+    background-color: #fff;
+}
+#marquee img{
+    border-radius: 10px;
+    margin-right: 20px;
+    margin-top: 50px;
+}
+
+#gh div{
+    margin-left: 30px;
+    padding: 3px 3px 30px 3px;
+}
+
+#gh #tt{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 5px;
+
+}
+
+#tt p{
+    margin-top: 10px;
+}
+
+#tt button{
+    padding: 10px;
+    height: 35px;
+    margin-right: 20px;
+}
+

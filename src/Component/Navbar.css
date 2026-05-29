@@ -1,0 +1,12 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+#navlist span{
+    margin-left: 15px;
+}
+
+#navlist span Link{
+    color: white;
+    text-decoration:dotted;
+}

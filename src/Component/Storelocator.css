@@ -1,0 +1,20 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+#box{
+    height: 200px;
+    text-align: center;
+    color: white;
+    background-color: #0cb3a9;
+    padding-top: 10px;
+    border-radius: 0px 0px 120px 120px;
+}
+#button button{
+    font-size: small;
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 5px 15px;
+    border-radius:  10px;
+    background-color: white;
+}

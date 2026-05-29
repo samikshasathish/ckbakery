@@ -1,0 +1,25 @@
+/* img{
+    float: right;
+    margin-left: 70%;
+} */
+*{
+    padding: 0;
+    margin: 0;
+}
+ul li{
+    margin-bottom: 15px;
+}
+#two, #four{
+    background-color: #FDF3F4;
+    color: #201C1D;
+    margin-top: 30px;
+    padding: 40px;
+    font-weight: 400;
+}
+ #two, #three, #four, h3, p{
+    margin-bottom: 15px;
+
+}
+#three, #five{
+    padding: 40px;
+}
